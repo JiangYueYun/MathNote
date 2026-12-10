@@ -1,0 +1,16 @@
+# 别名索引
+
+按中文或英文找公式。本文件手工维护。别名不是第二条源，陈述以链接为准。
+
+新增公式时加行。歧义名称不收，例如单独的 Leibniz rule 同时指乘积法则和高阶导数公式。
+
+约定本身没有 id。傅里叶、拉普拉斯、z 变换的归一化在 [notation.md](notation.md)。
+
+| 别名 | id | 位置 |
+| --- | --- | --- |
+| 乘积的行列式 | linalg.det.product | [determinants.md](../02-algebra/linear-algebra/determinants.md#linalg-det-product) |
+| 行列式乘法 | linalg.det.product | [determinants.md](../02-algebra/linear-algebra/determinants.md#linalg-det-product) |
+| det(AB)=det(A)det(B) | linalg.det.product | [determinants.md](../02-algebra/linear-algebra/determinants.md#linalg-det-product) |
+| multiplicative property of determinants | linalg.det.product | [determinants.md](../02-algebra/linear-algebra/determinants.md#linalg-det-product) |
+| 乘积法则 | real.deriv.product | [differentiation.md](../04-analysis/real-analysis/differentiation.md#real-deriv-product) |
+| product rule | real.deriv.product | [differentiation.md](../04-analysis/real-analysis/differentiation.md#real-deriv-product) |
