@@ -13,4 +13,8 @@ id 前缀：`na`。
 
 ## 文件
 
-尚无。第一条公式按 [formula-template.md](../../00-meta/formula-template.md) 写入新文件，并登记到这里。
+| 文件 | 内容 | 状态 |
+| --- | --- | --- |
+| [interpolation.md](interpolation.md) | 插值 | 已有 |
+
+再增加文件时，按 [formula-template.md](../../00-meta/formula-template.md) 写入，并登记到这张表。未写入的文件先不创建。

@@ -14,3 +14,6 @@
 | multiplicative property of determinants | linalg.det.product | [determinants.md](../02-algebra/linear-algebra/determinants.md#linalg-det-product) |
 | 乘积法则 | real.deriv.product | [differentiation.md](../04-analysis/real-analysis/differentiation.md#real-deriv-product) |
 | product rule | real.deriv.product | [differentiation.md](../04-analysis/real-analysis/differentiation.md#real-deriv-product) |
+| 双线性插值 | na.interp.bilinear | [interpolation.md](../08-numerical-optimization/numerical-analysis/interpolation.md#na-interp-bilinear) |
+| bilinear interpolation | na.interp.bilinear | [interpolation.md](../08-numerical-optimization/numerical-analysis/interpolation.md#na-interp-bilinear) |
+| 格子上的双线性插值 | na.interp.bilinear | [interpolation.md](../08-numerical-optimization/numerical-analysis/interpolation.md#na-interp-bilinear) |
