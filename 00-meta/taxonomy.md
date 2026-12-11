@@ -63,6 +63,7 @@
 | ζ、素数定理、Dirichlet 级数 | number-theory/analytic | 不要在特殊函数里再写一份源 |
 | 代数整数、类群、p-adic | number-theory/algebraic | 初等算术 |
 | 极限、连续、导数、Riemann 积分、一致收敛 | real-analysis | Lebesgue 放测度；向量分析放 vector-calculus |
+| Hölder、积分形式的 Jensen | real-analysis | 进入 $L^p$ 后改记 measure-theory，并回链 |
 | 测度、Lebesgue、收敛定理 | measure-theory | 用概率语言写的几乎必然、条件期望放概率论 |
 | 全纯、Cauchy、留数、Laurent | complex-analysis | 部分分式本身的代数恒等式放初等代数 |
 | Banach、Hilbert、算子谱 | functional-analysis | 矩阵特征值放线性代数 |
