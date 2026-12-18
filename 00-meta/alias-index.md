@@ -17,3 +17,7 @@
 | 双线性插值 | na.interp.bilinear | [interpolation.md](../08-numerical-optimization/numerical-analysis/interpolation.md#na-interp-bilinear) |
 | bilinear interpolation | na.interp.bilinear | [interpolation.md](../08-numerical-optimization/numerical-analysis/interpolation.md#na-interp-bilinear) |
 | 格子上的双线性插值 | na.interp.bilinear | [interpolation.md](../08-numerical-optimization/numerical-analysis/interpolation.md#na-interp-bilinear) |
+| 奇异值分解 | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
+| 奇异值分解的存在性 | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
+| SVD | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
+| singular value decomposition | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
