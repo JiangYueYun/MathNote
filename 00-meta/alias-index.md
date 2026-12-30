@@ -21,3 +21,7 @@
 | 奇异值分解的存在性 | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
 | SVD | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
 | singular value decomposition | linalg.svd.existence | [decompositions.md](../02-algebra/linear-algebra/decompositions.md#linalg-svd-existence) |
+| Householder 法向正交基 | linalg.householder.basis | [inner-product.md](../02-algebra/linear-algebra/inner-product.md#linalg-householder-basis) |
+| Householder 正交基 | linalg.householder.basis | [inner-product.md](../02-algebra/linear-algebra/inner-product.md#linalg-householder-basis) |
+| Duff 正交基 | linalg.householder.basis | [inner-product.md](../02-algebra/linear-algebra/inner-product.md#linalg-householder-basis) |
+| orthonormal basis from a unit vector | linalg.householder.basis | [inner-product.md](../02-algebra/linear-algebra/inner-product.md#linalg-householder-basis) |

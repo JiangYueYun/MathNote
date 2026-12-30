@@ -22,7 +22,7 @@ id 前缀：`linalg`。
 | matrices.md | 运算、逆、秩、分块、迹 | 未建 |
 | eigenvalues.md | 特征多项式、对角化、Jordan | 未建 |
 | [decompositions.md](decompositions.md) | LU、QR、谱分解、SVD | 已有 |
-| inner-product.md | 内积、正交、范数、伴随 | 未建 |
+| [inner-product.md](inner-product.md) | 内积、正交、范数、伴随 | 已有 |
 | multilinear.md | 张量积、Kronecker、向量化 | 未建 |
 | matrix-calculus.md | 矩阵求导恒等式 | 未建 |
 
